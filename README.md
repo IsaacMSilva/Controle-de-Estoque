@@ -2,6 +2,7 @@
 
 Sistema de controle de estoque para pequenos negócios. Cadastre produtos, registre entradas e saídas, veja na hora o que está acabando e baixe relatórios. Funciona direto no navegador, sem servidor e sem banco de dados.
 
+![CI](https://github.com/IsaacMSilva/Controle-de-Estoque/actions/workflows/ci.yml/badge.svg)
 ![React](https://img.shields.io/badge/React-18-149eca?logo=react&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)
 ![Licença](https://img.shields.io/badge/licen%C3%A7a-MIT-green)
